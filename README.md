@@ -1,216 +1,214 @@
-<h1 align="center">
- Hi 👋, I'm Charukesh
-</h1>
+<div align="center">
 
-<h3 align="center">
-🔐 Cybersecurity Student | Full Stack Developer | Security Enthusiast
-</h3>
+```ascii
+██████╗██╗  ██╗ █████╗ ██████╗ ██╗   ██╗██╗  ██╗███████╗███████╗██╗  ██╗
+██╔════╝██║  ██║██╔══██╗██╔══██╗██║   ██║██║ ██╔╝██╔════╝██╔════╝██║  ██║
+██║     ███████║███████║██████╔╝██║   ██║█████╔╝ █████╗  ███████╗███████║
+██║     ██╔══██║██╔══██║██╔══██╗██║   ██║██╔═██╗ ██╔══╝  ╚════██║██╔══██║
+╚██████╗██║  ██║██║  ██║██║  ██║╚██████╔╝██║  ██╗███████╗███████║██║  ██║
+ ╚═════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═╝╚══════╝╚══════╝╚═╝  ╚═╝
+```
 
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=24&center=true&vCenter=true&width=700&lines=Cybersecurity+Student;Ethical+Hacking+Learner;Java+Developer;React+%7C+Spring+Boot+Developer;Always+Learning+New+Technologies!" />
-</p>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=900&lines=root%40charukesh%3A~%24+whoami;Cybersecurity+Student;Ethical+Hacking+Learner;Full+Stack+Developer;Linux+%7C+Java+%7C+React+%7C+Spring+Boot;Access+Granted..."/>
 
----
-
-## 🚀 About Me
-
-🎓 Final Year Cybersecurity Student
-
-🔒 Passionate about Cyber Security & Ethical Hacking
-
-💻 Full Stack Developer (React + Spring Boot)
-
-🌱 Currently Learning
-
-- Penetration Testing
-- Cloud Security
-- Malware Analysis
-- Network Security
-
-🎯 Goal
-
-Become a Cyber Security Engineer
+</div>
 
 ---
 
-# 🛠 Tech Stack
+# > whoami
 
-### Programming Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=java,python,c,javascript,mysql" />
-</p>
-
-### Frontend
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,html,css,bootstrap,vite" />
-</p>
-
-### Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=spring,nodejs,express" />
-</p>
-
-### Database
-
-<p>
-<img src="https://skillicons.dev/icons?i=mysql" />
-</p>
-
-### Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,postman" />
-</p>
+```bash
+Name        : Charukesh
+Role        : Cybersecurity Student
+Focus       : Ethical Hacking
+OS          : Kali Linux
+Editor      : VS Code
+Mission     : Secure the Digital World
+Status      : Learning Never Stops
+```
 
 ---
 
-# 🔐 Cyber Security Skills
+# > ls skills/
 
-✔ Vulnerability Assessment
+```text
+📂 Programming
+ ├── Java
+ ├── Python
+ ├── JavaScript
+ ├── SQL
 
-✔ Penetration Testing Basics
+📂 Web
+ ├── React
+ ├── HTML
+ ├── CSS
+ ├── Bootstrap
+ ├── Vite
 
-✔ Network Security
+📂 Backend
+ ├── Spring Boot
+ ├── Node.js
+ ├── Express
 
-✔ Linux Administration
+📂 Database
+ └── MySQL
 
-✔ Windows Administration
-
-✔ SQL Injection
-
-✔ OWASP Top 10
-
-✔ Wireshark
-
-✔ Nmap
-
-✔ Burp Suite
-
----
-
-# 🚀 Featured Projects
-
-### 🐾 Pettrimony
-
-A Pet Matching Web Application
-
-⚡ React
-
-⚡ Spring Boot
-
-⚡ MySQL
-
-⚡ Clerk Authentication
+📂 Cyber Security
+ ├── Linux
+ ├── OWASP Top 10
+ ├── Burp Suite
+ ├── Wireshark
+ ├── Nmap
+ ├── Network Security
+ ├── SQL Injection
+ ├── Vulnerability Assessment
+ └── Penetration Testing
+```
 
 ---
 
-### 🛡 Malware Detection
-
-Android Malware Detection using Machine Learning
-
-Python
-
-GAN
-
-Cyber Security
-
----
-
-# 📊 GitHub Stats
+# > tools --version
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight"/>
+<img src="https://skillicons.dev/icons?i=linux,bash,java,python,javascript,react,spring,nodejs,mysql,git,github,vscode,postman&theme=dark"/>
 
 </p>
 
 ---
 
-# 💻 Most Used Languages
+# > cat projects.log
+
+## 🐾 Pettrimony
+
+```
+[✔] React
+[✔] Spring Boot
+[✔] MySQL
+[✔] Clerk Authentication
+[✔] Responsive UI
+```
+
+---
+
+## 🛡 Malware Detection
+
+```
+[✔] Machine Learning
+[✔] Python
+[✔] Android Malware Detection
+[✔] GAN
+```
+
+---
+
+# > system_status
+
+```text
+███████████████████████████████████ 95%
+
+System Integrity ............ OK
+
+Firewall .................... ENABLED
+
+Threat Detection ............ ACTIVE
+
+Learning Mode ............... RUNNING
+
+Coffee Level ............... ██████████ 100%
+```
+
+---
+
+# > github --stats
 
 <p align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&theme=chartreuse-dark&show_icons=true&hide_border=true"/>
+
+<img height="170" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=chartreuse-dark&hide_border=true"/>
 
 </p>
 
 ---
 
-# 🏆 GitHub Trophies
+# > top_languages
 
 <p align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=onedark&row=1&column=7"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=chartreuse-dark&hide_border=true"/>
 
 </p>
 
 ---
 
-# 📈 Contribution Graph
+# > activity_monitor
 
 <p align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=000000&color=00ff41&line=00ff41&point=00ff41&area=true&hide_border=true"/>
 
 </p>
 
 ---
 
-# 🐍 Contribution Snake
+# > trophies
 
 <p align="center">
 
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.svg"/>
+<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=matrix&no-frame=true&margin-w=10"/>
 
 </p>
 
 ---
 
-# 🌐 Connect with Me
+# > access_log
 
-<p>
+```text
+[✓] Linux
+[✓] Networking
+[✓] Ethical Hacking
+[✓] Penetration Testing
+[✓] Malware Analysis
+[✓] Web Security
+```
+
+---
+
+# > connect
+
+<p align="center">
+
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00ff41"/>
+</a>
 
 <a href="https://linkedin.com/in/YOUR_LINKEDIN">
-<img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=00ff41"/>
 </a>
 
 <a href="mailto:YOUR_EMAIL">
-<img src="https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail"/>
-</a>
-
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=00ff41"/>
 </a>
 
 </p>
 
 ---
 
-# ☕ Random Dev Quote
+<div align="center">
 
-<p align="center">
+## ACCESS TERMINAL
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
+```bash
+root@charukesh:~$ sudo secure_the_world
 
-</p>
+[###############################] 100%
 
----
+Mission Accepted...
+```
 
-<p align="center">
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=SYSTEM+VISITORS&color=00ff41&style=for-the-badge"/>
 
-### 👀 Visitor Count
+### "Hack the vulnerabilities, not the people."
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile+Views&color=blueviolet&style=for-the-badge"/>
-
-</p>
-
----
-
-<h3 align="center">
-⭐ "Security isn't a product, it's a process."
-</h3>
+</div>
